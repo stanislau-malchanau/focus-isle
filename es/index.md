@@ -1,12 +1,12 @@
 ---
-title: "Focus Isle: Pomodoro Timer, un temporizador de estudio acogedor con un capitán gato"
+title: "Focus Isle: Pomodoro Estudio, un temporizador acogedor con un capitán gato"
 description: "Un temporizador Pomodoro acogedor para concentrarte y estudiar en iPhone: un capitán gato navega hacia una isla nueva mientras te concentras. Diario de estudio, bloqueo de apps con Tiempo de uso, Actividad en directo. Funciona sin conexión, sin anuncios y sin cuenta."
 lang: es
 ---
 
-# Focus Isle: Pomodoro Timer
+# Focus Isle: Pomodoro Estudio
 
-**Focus Isle: Pomodoro Timer es un temporizador acogedor para concentrarte y estudiar en iPhone y iPhone Duo. Toca «Zarpar» y, mientras te concentras, un capitán gato navega hacia la siguiente isla: 25 minutos de forma predeterminada, o Profundo y tus propias duraciones, con descansos cortos y largos. Un diario cuenta tus horas por actividad, el modo estricto mantiene cerradas las apps que elijas gracias a Tiempo de uso y una Actividad en directo muestra el tiempo en tu pantalla bloqueada. El temporizador funciona sin conexión, sin anuncios y sin cuenta. Gratis con 2 viajes al día; Focus Isle+ desbloquea viajes ilimitados y todo tu historial.**
+**Focus Isle: Pomodoro Estudio es un temporizador acogedor para concentrarte y estudiar en iPhone y iPhone Duo. Toca «Zarpar» y, mientras te concentras, un capitán gato navega hacia la siguiente isla: 25 minutos de forma predeterminada, o Profundo y tus propias duraciones, con descansos cortos y largos. Un diario cuenta tus horas por actividad, el modo estricto mantiene cerradas las apps que elijas gracias a Tiempo de uso y una Actividad en directo muestra el tiempo en tu pantalla bloqueada. El temporizador funciona sin conexión, sin anuncios y sin cuenta. Gratis con 2 viajes al día; Focus Isle+ desbloquea viajes ilimitados y todo tu historial.**
 
 [Descarga Focus Isle en el App Store](https://apps.apple.com/app/id6822272100)
 
@@ -57,7 +57,7 @@ normalmente en unos dos días.
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Focus Isle: Pomodoro Timer",
+  "name": "Focus Isle: Pomodoro Estudio",
   "alternateName": "Focus Isle",
   "description": "Un temporizador Pomodoro acogedor para concentrarte y estudiar en iPhone: un capitán gato navega hacia una isla nueva mientras te concentras. Diario de estudio, bloqueo de apps con Tiempo de uso, Actividad en directo. Funciona sin conexión, sin anuncios y sin cuenta.",
   "url": "https://stanislau-malchanau.github.io/focus-isle/es/",

@@ -1,12 +1,12 @@
 ---
-title: "Focus Isle: Pomodoro Timer, ein gemütlicher Lerntimer mit Katzenkapitän"
+title: "Focus Isle: Pomodoro Lerntimer, gemütlich lernen mit Katzenkapitän"
 description: "Ein gemütlicher Pomodoro-Timer zum Fokussieren und Lernen auf dem iPhone: Ein Katzenkapitän segelt zu einer neuen Insel, während du dich konzentrierst. Lernjournal, App-Sperre per Bildschirmzeit, Live-Aktivität. Funktioniert offline, ohne Werbung, ohne Konto."
 lang: de
 ---
 
-# Focus Isle: Pomodoro Timer
+# Focus Isle: Pomodoro Lerntimer
 
-**Focus Isle: Pomodoro Timer ist ein gemütlicher Fokus- und Lerntimer für iPhone und iPhone Duo. Tippe auf „Lossegeln“, und während du lernst, segelt ein Katzenkapitän zur nächsten Insel: standardmäßig 25 Minuten, oder Intensiv und eigene Längen, mit kurzen und langen Pausen. Ein Journal zählt deine Stunden nach Aktivität, der strenge Modus hält gewählte Apps per Bildschirmzeit geschlossen, und eine Live-Aktivität zeigt die Zeit auf deinem Sperrbildschirm. Der Timer läuft offline, ohne Werbung und ohne Konto. Gratis mit 2 Fahrten am Tag; Focus Isle+ schaltet unbegrenzte Fahrten und deinen ganzen Verlauf frei.**
+**Focus Isle: Pomodoro Lerntimer ist ein gemütlicher Timer zum Fokussieren und Lernen für iPhone und iPhone Duo. Tippe auf „Lossegeln“, und während du lernst, segelt ein Katzenkapitän zur nächsten Insel: standardmäßig 25 Minuten, oder Intensiv und eigene Längen, mit kurzen und langen Pausen. Ein Journal zählt deine Stunden nach Aktivität, der strenge Modus hält gewählte Apps per Bildschirmzeit geschlossen, und eine Live-Aktivität zeigt die Zeit auf deinem Sperrbildschirm. Der Timer läuft offline, ohne Werbung und ohne Konto. Gratis mit 2 Fahrten am Tag; Focus Isle+ schaltet unbegrenzte Fahrten und deinen ganzen Verlauf frei.**
 
 [Focus Isle im App Store laden](https://apps.apple.com/app/id6822272100)
 
@@ -57,7 +57,7 @@ meist innerhalb von zwei Tagen.
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Focus Isle: Pomodoro Timer",
+  "name": "Focus Isle: Pomodoro Lerntimer",
   "alternateName": "Focus Isle",
   "description": "Ein gemütlicher Pomodoro-Timer zum Fokussieren und Lernen auf dem iPhone: Ein Katzenkapitän segelt zu einer neuen Insel, während du dich konzentrierst. Lernjournal, App-Sperre per Bildschirmzeit, Live-Aktivität. Funktioniert offline, ohne Werbung, ohne Konto.",
   "url": "https://stanislau-malchanau.github.io/focus-isle/de/",
