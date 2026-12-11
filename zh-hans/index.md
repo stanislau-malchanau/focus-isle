@@ -4,9 +4,9 @@ description: "适用于 iPhone 的温馨番茄钟专注学习计时器：你专�
 lang: zh-Hans
 ---
 
-# Focus Isle：番茄钟学习计时器
+# Focus Isle（可爱猫咪番茄钟：学习计时器）
 
-**Focus Isle：番茄钟学习计时器是一款适用于 iPhone 和 iPhone Duo 的温馨专注与学习计时器。轻点“出航”，在你专注的时候，猫船长会驶向下一座岛：默认 25 分钟，也可以选深度或自定义时长，中间还有短休息和长休息。学习日志按活动统计你的时长，严格模式借助屏幕使用时间让你选好的应用保持关闭，实时活动在锁定屏幕上显示时间。计时器离线也能用，没有广告，也不需要账户。免费版每天可航行 2 次；Focus Isle+ 解锁不限次数的航行和完整历史。**
+**Focus Isle（可爱猫咪番茄钟：学习计时器）是一款适用于 iPhone 和 iPhone Duo 的温馨专注与学习计时器。轻点“出航”，在你专注的时候，猫船长会驶向下一座岛：默认 25 分钟，也可以选深度或自定义时长，中间还有短休息和长休息。学习日志按活动统计你的时长，严格模式借助屏幕使用时间让你选好的应用保持关闭，实时活动在锁定屏幕上显示时间。计时器离线也能用，没有广告，也不需要账户。免费版每天可航行 2 次；Focus Isle+ 解锁不限次数的航行和完整历史。**
 
 [在 App Store 下载 Focus Isle](https://apps.apple.com/app/id6822272100)
 
@@ -57,7 +57,7 @@ lang: zh-Hans
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Focus Isle：番茄钟学习计时器",
+  "name": "Focus Isle（可爱猫咪番茄钟：学习计时器）",
   "alternateName": "Focus Isle",
   "description": "适用于 iPhone 的温馨番茄钟专注学习计时器：你专注的时候，猫船长驶向一座新岛。学习日志、用屏幕使用时间屏蔽应用、实时活动。离线可用，没有广告，无需账户。",
   "url": "https://stanislau-malchanau.github.io/focus-isle/zh-hans/",

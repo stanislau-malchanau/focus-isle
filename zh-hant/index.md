@@ -4,9 +4,9 @@ description: "適用於 iPhone 的溫馨番茄鐘專注讀書計時器：你專�
 lang: zh-Hant
 ---
 
-# Focus Isle：番茄鐘讀書計時器
+# Focus Isle（貓咪番茄鐘：可愛讀書計時器與學習紀錄）
 
-**Focus Isle：番茄鐘讀書計時器是一款適用於 iPhone 和 iPhone Duo 的溫馨專注與讀書計時器。點一下「出航」，在你專注的時候，貓船長會駛向下一座島：預設 25 分鐘，也可以選深度或自訂時長，中間還有短休息和長休息。讀書日誌會依活動統計你的時數，嚴格模式透過螢幕使用時間讓你選好的 App 保持鎖住，即時動態則在鎖定畫面上顯示時間。計時器離線也能用，沒有廣告，也不用註冊帳號。免費版每天可以航行 2 趟；Focus Isle+ 解鎖無限次航行和完整的歷史紀錄。**
+**Focus Isle（貓咪番茄鐘：可愛讀書計時器與學習紀錄）是一款適用於 iPhone 和 iPhone Duo 的溫馨專注與讀書計時器。點一下「出航」，在你專注的時候，貓船長會駛向下一座島：預設 25 分鐘，也可以選深度或自訂時長，中間還有短休息和長休息。讀書日誌會依活動統計你的時數，嚴格模式透過螢幕使用時間讓你選好的 App 保持鎖住，即時動態則在鎖定畫面上顯示時間。計時器離線也能用，沒有廣告，也不用註冊帳號。免費版每天可以航行 2 趟；Focus Isle+ 解鎖無限次航行和完整的歷史紀錄。**
 
 [在 App Store 下載 Focus Isle](https://apps.apple.com/app/id6822272100)
 
@@ -57,7 +57,7 @@ lang: zh-Hant
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Focus Isle：番茄鐘讀書計時器",
+  "name": "Focus Isle（貓咪番茄鐘：可愛讀書計時器與學習紀錄）",
   "alternateName": "Focus Isle",
   "description": "適用於 iPhone 的溫馨番茄鐘專注讀書計時器：你專注的時候，貓船長會駛向一座新島。讀書日誌、用螢幕使用時間封鎖 App、即時動態。離線可用、沒有廣告、不用帳號。",
   "url": "https://stanislau-malchanau.github.io/focus-isle/zh-hant/",

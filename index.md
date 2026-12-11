@@ -1,11 +1,11 @@
 ---
-title: "Focus Isle: Pomodoro Timer, a cozy study timer with a cat captain"
+title: "Focus Isle (Cat Pomodoro: Cute Study Timer), a cozy study timer with a cat captain"
 description: "A cozy Pomodoro focus and study timer for iPhone: a cat captain sails to a new island while you focus. Study journal, Screen Time app blocking, Live Activity. Works offline, no ads, no account."
 ---
 
-# Focus Isle: Pomodoro Timer
+# Focus Isle (Cat Pomodoro: Cute Study Timer)
 
-**Focus Isle: Pomodoro Timer is a cozy focus and study timer for iPhone and iPhone Duo. Tap Set sail, and while you focus a cat captain sails to the next island: 25 minutes by default, or Deep and your own lengths, with short and long breaks. A journal counts your hours by activity, Strict mode keeps the apps you pick closed through Screen Time, and a Live Activity shows the time on your Lock Screen. The timer works offline, there are no ads and no account. Free with 2 voyages a day; Focus Isle+ unlocks unlimited voyages and your whole history.**
+**Focus Isle (Cat Pomodoro: Cute Study Timer) is a cozy focus and study timer for iPhone and iPhone Duo. Tap Set sail, and while you focus a cat captain sails to the next island: 25 minutes by default, or Deep and your own lengths, with short and long breaks. A journal counts your hours by activity, Strict mode keeps the apps you pick closed through Screen Time, and a Live Activity shows the time on your Lock Screen. The timer works offline, there are no ads and no account. Free with 2 voyages a day; Focus Isle+ unlocks unlimited voyages and your whole history.**
 
 [Download Focus Isle on the App Store](https://apps.apple.com/app/id6822272100)
 
@@ -56,7 +56,7 @@ usually within two days.
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Focus Isle: Pomodoro Timer",
+  "name": "Focus Isle (Cat Pomodoro: Cute Study Timer)",
   "alternateName": "Focus Isle",
   "description": "A cozy Pomodoro focus and study timer for iPhone: a cat captain sails to a new island while you focus. Study journal, Screen Time app blocking, Live Activity. Works offline, no ads, no account.",
   "url": "https://stanislau-malchanau.github.io/focus-isle/",

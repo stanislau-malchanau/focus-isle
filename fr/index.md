@@ -1,12 +1,12 @@
 ---
-title: "Focus Isle : Minuteur Pomodoro, réviser en douceur avec un capitaine chat"
+title: "Focus Isle (Pomodoro Chat : Minuteur Étude), réviser en douceur avec un capitaine chat"
 description: "Un minuteur Pomodoro douillet pour te concentrer et étudier sur iPhone : un capitaine chat vogue vers une nouvelle île pendant que tu te concentres. Journal d’étude, blocage d’apps avec Temps d’écran, Activité en direct. Fonctionne hors ligne, sans pub, sans compte."
 lang: fr
 ---
 
-# Focus Isle : Minuteur Pomodoro
+# Focus Isle (Pomodoro Chat : Minuteur Étude)
 
-**Focus Isle : Minuteur Pomodoro est un compagnon douillet de concentration et d’étude pour iPhone et iPhone Duo. Touche « Appareiller » et, pendant que tu travailles, un capitaine chat file vers l’île suivante : 25 minutes par défaut, ou Profond et tes propres durées, avec repos courts et longs. Un journal compte tes heures par activité, le mode strict garde fermées les apps choisies via Temps d’écran, et une Activité en direct affiche le temps sur l’écran verrouillé. Le minuteur marche hors ligne, sans pub ni compte. Gratuit avec 2 voyages par jour ; Focus Isle+ débloque les voyages illimités et tout ton historique.**
+**Focus Isle (Pomodoro Chat : Minuteur Étude) est un compagnon douillet de concentration et d’étude pour iPhone et iPhone Duo. Touche « Appareiller » et, pendant que tu travailles, un capitaine chat file vers l’île suivante : 25 minutes par défaut, ou Profond et tes propres durées, avec repos courts et longs. Un journal compte tes heures par activité, le mode strict garde fermées les apps choisies via Temps d’écran, et une Activité en direct affiche le temps sur l’écran verrouillé. Le minuteur marche hors ligne, sans pub ni compte. Gratuit avec 2 voyages par jour ; Focus Isle+ débloque les voyages illimités et tout ton historique.**
 
 [Télécharger Focus Isle sur l’App Store](https://apps.apple.com/app/id6822272100)
 
@@ -57,7 +57,7 @@ en général sous deux jours.
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Focus Isle : Minuteur Pomodoro",
+  "name": "Focus Isle (Pomodoro Chat : Minuteur Étude)",
   "alternateName": "Focus Isle",
   "description": "Un minuteur Pomodoro douillet pour te concentrer et étudier sur iPhone : un capitaine chat vogue vers une nouvelle île pendant que tu te concentres. Journal d’étude, blocage d’apps avec Temps d’écran, Activité en direct. Fonctionne hors ligne, sans pub, sans compte.",
   "url": "https://stanislau-malchanau.github.io/focus-isle/fr/",
