@@ -7,7 +7,7 @@ lang: de
 
 *Dies ist eine Übersetzung. Weicht sie von der [englischen Fassung](../terms) ab, ist die englische Fassung maßgeblich.*
 
-Gültig ab: 2026-10-13
+Gültig ab: 2026-12-24
 
 Diese Nutzungsbedingungen („Bedingungen“) gelten für Focus Isle (die „App“), entwickelt von Stanislau Malchanau („wir“, „uns“). Sie ergänzen die Endbenutzer-Lizenzvereinbarung von Apple für lizenzierte Anwendungen (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) (die „Apple-EULA“). Stehen diese Bedingungen im Widerspruch zur Apple-EULA, hat die Apple-EULA Vorrang. Durch die Nutzung der App stimmen Sie diesen Bedingungen zu.
 
@@ -17,7 +17,7 @@ Wir gewähren Ihnen eine persönliche, nicht übertragbare, nicht ausschließlic
 
 ## 2. Abonnements
 
-- Die App ist kostenlos nutzbar, mit zwei Fahrten pro Tag. Focus Isle+ schaltet optionale Premium-Funktionen frei (beliebig viele Fahrten pro Tag, Ihren vollständigen Verlauf und Kalender, den PDF-Bericht über Ihre Stunden, Ziele mit Stichtag sowie seltene Begegnungen und Funde), und zwar über ein automatisch verlängerbares Abonnement: monatlich oder jährlich.
+- Die App ist kostenlos nutzbar, mit vier Fahrten pro Tag. Focus Isle+ schaltet optionale Premium-Funktionen frei (beliebig viele Fahrten pro Tag, Ihren vollständigen Verlauf und Kalender, den PDF-Bericht über Ihre Stunden, Ziele mit Stichtag sowie seltene Begegnungen und Funde), und zwar über ein automatisch verlängerbares Abonnement: monatlich oder jährlich.
 - Die Zahlung wird Ihrem Apple Account belastet, wenn Sie den Kauf bestätigen.
 - Das Abonnement verlängert sich automatisch zum gleichen Preis und für den gleichen Zeitraum, sofern Sie es nicht mindestens 24 Stunden vor Ende des aktuellen Zeitraums kündigen. Die Verlängerung wird Ihrem Account innerhalb der 24 Stunden vor Ende des Zeitraums belastet.
 - Sie können das Abonnement in iOS unter Einstellungen > [Ihr Name] > Abonnements verwalten oder kündigen. Eine Kündigung verhindert die nächste Verlängerung; der aktuelle Zeitraum bleibt aktiv.

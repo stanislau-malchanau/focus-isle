@@ -7,7 +7,7 @@ lang: pt
 
 *Esta é uma tradução. Se ela divergir da [versão em inglês](../terms), prevalecerá a versão em inglês.*
 
-Data de vigência: 2026-10-13
+Data de vigência: 2026-12-24
 
 Estes Termos de Uso ("Termos") se aplicam ao Focus Isle (o "Aplicativo"), desenvolvido por Stanislau Malchanau ("nós"). Eles complementam o Contrato de Licença de Usuário Final de Aplicativo Licenciado da Apple (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) (o "EULA da Apple"). Em caso de conflito entre estes Termos e o EULA da Apple, prevalecerá o EULA da Apple. Ao usar o Aplicativo, você concorda com estes Termos.
 
@@ -17,7 +17,7 @@ Concedemos a você uma licença pessoal, intransferível e não exclusiva para u
 
 ## 2. Assinaturas
 
-- O uso do Aplicativo é gratuito, com duas viagens por dia. O Focus Isle+ desbloqueia recursos premium opcionais (quantas viagens por dia você quiser, seu histórico e calendário completos, o relatório em PDF das suas horas, metas com data-limite e encontros e achados raros) por meio de uma assinatura com renovação automática: mensal ou anual.
+- O uso do Aplicativo é gratuito, com quatro viagens por dia. O Focus Isle+ desbloqueia recursos premium opcionais (quantas viagens por dia você quiser, seu histórico e calendário completos, o relatório em PDF das suas horas, metas com data-limite e encontros e achados raros) por meio de uma assinatura com renovação automática: mensal ou anual.
 - O pagamento é cobrado na sua Conta Apple quando você confirma a compra.
 - A assinatura é renovada automaticamente pelo mesmo preço e pelo mesmo período, a menos que você a cancele pelo menos 24 horas antes do fim do período atual. A renovação é cobrada na sua conta nas 24 horas anteriores ao fim do período.
 - Você pode gerenciar ou cancelar a assinatura em Ajustes do iOS > [seu nome] > Assinaturas. O cancelamento interrompe a próxima renovação; o período atual permanece ativo.

@@ -5,7 +5,7 @@ description: "A cozy Pomodoro focus and study timer for iPhone: a cat captain sa
 
 # Focus Isle (Cat Pomodoro: Cute Study Timer)
 
-**Focus Isle (Cat Pomodoro: Cute Study Timer) is a cozy focus and study timer for iPhone and iPhone Duo. Tap Set sail, and while you focus a cat captain sails to the next island: 25 minutes by default, or Deep and your own lengths, with short and long breaks. A journal counts your hours by activity, Strict mode keeps the apps you pick closed through Screen Time, and a Live Activity shows the time on your Lock Screen. The timer works offline, there are no ads and no account. Free with 2 voyages a day; Focus Isle+ unlocks unlimited voyages and your whole history.**
+**Focus Isle (Cat Pomodoro: Cute Study Timer) is a cozy focus and study timer for iPhone and iPhone Duo. Tap Set sail, and while you focus a cat captain sails to the next island: 25 minutes by default, or Deep and your own lengths, with short and long breaks. A journal counts your hours by activity, Strict mode keeps the apps you pick closed through Screen Time, and a Live Activity shows the time on your Lock Screen. The timer works offline, there are no ads and no account. Free with 4 voyages a day; Focus Isle+ unlocks unlimited voyages and your whole history.**
 
 [Download Focus Isle on the App Store](https://apps.apple.com/app/id6822272100)
 
@@ -24,7 +24,7 @@ Students before exams, people who work or read in focused blocks, and anyone who
 
 **Does Focus Isle work offline?** Yes. The timer, voyages and journal work without internet. Real weather at sea and iCloud sync need a connection; offline, the sea makes its own weather.
 
-**Is Focus Isle free?** Yes, it is free to download. Every day you get 2 free voyages with breaks, goals, widgets and the Live Activity. Focus Isle+ costs $2.99 a month or $14.99 a year, with a 3-day free trial for new subscribers and a reminder a day before it ends.
+**Is Focus Isle free?** Yes, it is free to download. Every day you get 4 free voyages with breaks, goals, widgets and the Live Activity. Focus Isle+ costs $2.99 a month or $14.99 a year, with a 3-day free trial for new subscribers and a reminder a day before it ends.
 
 **Are there ads?** No. Focus Isle has no ads, ever.
 
@@ -118,7 +118,7 @@ usually within two days.
       "name": "Is Focus Isle free?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, it is free to download. Every day you get 2 free voyages with breaks, goals, widgets and the Live Activity. Focus Isle+ costs $2.99 a month or $14.99 a year, with a 3-day free trial for new subscribers and a reminder a day before it ends."
+        "text": "Yes, it is free to download. Every day you get 4 free voyages with breaks, goals, widgets and the Live Activity. Focus Isle+ costs $2.99 a month or $14.99 a year, with a 3-day free trial for new subscribers and a reminder a day before it ends."
       }
     },
     {

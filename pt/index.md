@@ -6,7 +6,7 @@ lang: pt
 
 # Focus Isle (Pomodoro Gato: Timer De Estudo)
 
-**Focus Isle (Pomodoro Gato: Timer De Estudo) é um app aconchegante de foco e estudo para iPhone e iPhone Duo. Toque em “Zarpar” e, enquanto você se concentra, um capitão gato navega até a próxima ilha: 25 minutos por padrão, ou Profundo e as durações que você quiser, com descansos curtos e longos. Um diário conta suas horas por atividade, o modo rigoroso mantém fechados os apps que você escolher pelo Tempo de Uso, e uma Atividade ao Vivo mostra o tempo na Tela Bloqueada. O timer funciona offline, sem anúncios e sem conta. Grátis com 2 viagens por dia; o Focus Isle+ libera viagens ilimitadas e todo o seu histórico.**
+**Focus Isle (Pomodoro Gato: Timer De Estudo) é um app aconchegante de foco e estudo para iPhone e iPhone Duo. Toque em “Zarpar” e, enquanto você se concentra, um capitão gato navega até a próxima ilha: 25 minutos por padrão, ou Profundo e as durações que você quiser, com descansos curtos e longos. Um diário conta suas horas por atividade, o modo rigoroso mantém fechados os apps que você escolher pelo Tempo de Uso, e uma Atividade ao Vivo mostra o tempo na Tela Bloqueada. O timer funciona offline, sem anúncios e sem conta. Grátis com 4 viagens por dia; o Focus Isle+ libera viagens ilimitadas e todo o seu histórico.**
 
 [Baixe o Focus Isle na App Store](https://apps.apple.com/app/id6822272100)
 
@@ -25,7 +25,7 @@ Estudantes antes das provas, quem trabalha ou lê em blocos de foco e qualquer p
 
 **O Focus Isle funciona offline?** Sim. O timer, as viagens e o diário funcionam sem internet. O clima real no mar e a sincronização com o iCloud precisam de conexão; offline, o mar cria o próprio clima.
 
-**O Focus Isle é grátis?** Sim, o download é grátis. Todo dia você tem 2 viagens grátis com descansos, metas, widgets e a Atividade ao Vivo. O Focus Isle+ custa $2.99 por mês ou $14.99 por ano, com um teste grátis de 3 dias para novos assinantes e um lembrete um dia antes do fim.
+**O Focus Isle é grátis?** Sim, o download é grátis. Todo dia você tem 4 viagens grátis com descansos, metas, widgets e a Atividade ao Vivo. O Focus Isle+ custa $2.99 por mês ou $14.99 por ano, com um teste grátis de 3 dias para novos assinantes e um lembrete um dia antes do fim.
 
 **Tem anúncios?** Não. O Focus Isle não tem anúncios, nunca.
 
@@ -119,7 +119,7 @@ normalmente em até dois dias.
       "name": "O Focus Isle é grátis?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sim, o download é grátis. Todo dia você tem 2 viagens grátis com descansos, metas, widgets e a Atividade ao Vivo. O Focus Isle+ custa $2.99 por mês ou $14.99 por ano, com um teste grátis de 3 dias para novos assinantes e um lembrete um dia antes do fim."
+        "text": "Sim, o download é grátis. Todo dia você tem 4 viagens grátis com descansos, metas, widgets e a Atividade ao Vivo. O Focus Isle+ custa $2.99 por mês ou $14.99 por ano, com um teste grátis de 3 dias para novos assinantes e um lembrete um dia antes do fim."
       }
     },
     {

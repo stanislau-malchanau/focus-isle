@@ -7,7 +7,7 @@ lang: es
 
 *Esta es una traducción. Si difiere de la [versión en inglés](../terms), prevalece la versión en inglés.*
 
-Fecha de entrada en vigor: 2026-10-13
+Fecha de entrada en vigor: 2026-12-24
 
 Estos Términos de uso (los «Términos») se aplican a Focus Isle (la «App»), creada por Stanislau Malchanau («nosotros»). Complementan el Contrato de licencia de usuario final de aplicaciones con licencia de Apple (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) (el «CLUF de Apple»). Si estos Términos entran en conflicto con el CLUF de Apple, prevalece el CLUF de Apple. Al usar la App, usted acepta estos Términos.
 
@@ -17,7 +17,7 @@ Le otorgamos una licencia personal, intransferible y no exclusiva para usar la A
 
 ## 2. Suscripciones
 
-- El uso de la App es gratuito, con dos travesías al día. Focus Isle+ desbloquea funciones premium opcionales (tantas travesías al día como desee, su historial completo y calendario, el informe en PDF de sus horas, objetivos con fecha límite, y encuentros y hallazgos raros) mediante una suscripción de renovación automática: mensual o anual.
+- El uso de la App es gratuito, con cuatro travesías al día. Focus Isle+ desbloquea funciones premium opcionales (tantas travesías al día como desee, su historial completo y calendario, el informe en PDF de sus horas, objetivos con fecha límite, y encuentros y hallazgos raros) mediante una suscripción de renovación automática: mensual o anual.
 - El pago se carga a su cuenta de Apple cuando confirma la compra.
 - La suscripción se renueva automáticamente al mismo precio y por el mismo período, a menos que la cancele al menos 24 horas antes del final del período actual. El cargo por la renovación se realiza en su cuenta dentro de las 24 horas previas al final del período.
 - Puede administrar o cancelar la suscripción en iOS, en Configuración > [su nombre] > Suscripciones. La cancelación impide la siguiente renovación; el período actual sigue activo.

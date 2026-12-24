@@ -7,7 +7,7 @@ lang: fr
 
 *Ceci est une traduction. En cas de divergence avec la [version anglaise](../terms), la version anglaise prévaut.*
 
-Date d'entrée en vigueur : 2026-10-13
+Date d'entrée en vigueur : 2026-12-24
 
 Les présentes Conditions d'utilisation (les « Conditions ») s'appliquent à Focus Isle (l'« App »), créée par Stanislau Malchanau (« nous »). Elles complètent le Contrat de licence d'utilisateur final des applications sous licence d'Apple (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) (le « CLUF d'Apple »). En cas de conflit entre les présentes Conditions et le CLUF d'Apple, le CLUF d'Apple prévaut. En utilisant l'App, vous acceptez les présentes Conditions.
 
@@ -17,7 +17,7 @@ Nous vous accordons une licence personnelle, non transférable et non exclusive 
 
 ## 2. Abonnements
 
-- L'utilisation de l'App est gratuite, avec deux voyages par jour. Focus Isle+ débloque des fonctionnalités premium facultatives (autant de voyages par jour que vous le souhaitez, votre historique complet et votre calendrier, le rapport PDF de vos heures, des objectifs à échéance, ainsi que des rencontres et des trouvailles rares) au moyen d'un abonnement à renouvellement automatique : mensuel ou annuel.
+- L'utilisation de l'App est gratuite, avec quatre voyages par jour. Focus Isle+ débloque des fonctionnalités premium facultatives (autant de voyages par jour que vous le souhaitez, votre historique complet et votre calendrier, le rapport PDF de vos heures, des objectifs à échéance, ainsi que des rencontres et des trouvailles rares) au moyen d'un abonnement à renouvellement automatique : mensuel ou annuel.
 - Le paiement est débité de votre compte Apple lorsque vous confirmez l'achat.
 - L'abonnement se renouvelle automatiquement au même prix et pour la même durée, sauf si vous l'annulez au moins 24 heures avant la fin de la période en cours. Le renouvellement est débité de votre compte dans les 24 heures précédant la fin de la période.
 - Vous pouvez gérer ou annuler l'abonnement dans iOS, sous Réglages > [votre nom] > Abonnements. L'annulation empêche le prochain renouvellement ; la période en cours reste active.

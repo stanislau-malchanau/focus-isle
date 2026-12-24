@@ -4,7 +4,7 @@ title: Focus Isle Terms of Use
 
 # Focus Isle Terms of Use
 
-Effective date: 2026-10-13
+Effective date: 2026-12-24
 
 These Terms of Use ("Terms") apply to Focus Isle (the "App"), made by Stanislau Malchanau
 ("we", "us"). They supplement Apple's Licensed Application End User License Agreement
@@ -19,7 +19,7 @@ devices that you own or control, as allowed by the App Store Terms of Service.
 
 ## 2. Subscriptions
 
-- The App is free to use, with two voyages a day. Focus Isle+ unlocks optional premium
+- The App is free to use, with four voyages a day. Focus Isle+ unlocks optional premium
   features (as many voyages a day as you like, your full history and calendar, the PDF
   report of your hours, goals by a date, and rare encounters and finds) through an
   auto-renewable subscription: monthly or yearly.
